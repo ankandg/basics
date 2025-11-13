@@ -1,0 +1,34 @@
+<mvc:View   xmlns:mvc="sap.ui.core.mvc" 
+            xmlns="sap.m" 
+             controllerName="ankan.hr.payroll.controller.View1">
+   <!-- <Button text="To Page 2" icon="sap-icon://accelerated" press="toNext" />
+    -->
+   <Page title="{i18n>IT_VIEW}">
+        
+        
+			
+        <content>
+            <SearchField id="idSF" search="onSearch" liveChange="onSearch"></SearchField>
+            <!-- <Toolbar design="Auto">
+				<ToolbarSpacer/>
+				<Button text="Approve" press="onPress" type="Accept"/>
+				<Button text="Reject" press="onPress" type="Reject"/>
+                </Toolbar> -->
+                
+            <List id="idLST" mode="Delete" delete="onDelete" itemPress="onNavNext" items="{
+                path: '/fruits',
+                sorter: {
+                    path : 'name'
+                }  
+            }" >
+                <items>
+                    <!-- <DisplayListItem label="{name}"  type="Navigation" ></DisplayListItem> -->
+                    <ObjectListItem intro="{taste}" title="{name}"
+                    number="{price}" numberUnit="{curr}" type="Navigation"
+                    icon="{image}" ></ObjectListItem> 
+                </items>            
+            </List>
+        </content>
+    </Page>
+
+</mvc:View>

@@ -1,0 +1,15 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" 
+          controllerName="emc.hr.payroll.controller.View2">
+    <Page title="View 2" showNavButton="true" navButtonPress="onBack">
+        <!-- <Button text="Back" icon="sap-icon://arrow-left"
+            press="onBack" /> -->
+            
+        <footer>
+            <Toolbar >
+                <ToolbarSpacer ></ToolbarSpacer>
+                <Button text="Order" type="Emphasized" />
+                <Button text="Cancel" type="Reject" />
+            </Toolbar>
+        </footer>
+    </Page>
+</mvc:View>         

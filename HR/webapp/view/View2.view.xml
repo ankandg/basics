@@ -1,0 +1,11 @@
+<mvc:View   xmlns:mvc="sap.ui.core.mvc" 
+            xmlns="sap.m" 
+
+            controllerName="ankan.hr.payroll.controller.View2" >
+   <Button text="To Page 1" icon="sap-icon://accelerated" press="toPrevious" />
+   <Page >
+      
+         <Button  text="Load" icon="sap-icon://action" type="Emphasized" press="onNext"></Button>
+    
+   </Page>
+</mvc:View>

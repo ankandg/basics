@@ -1,0 +1,7 @@
+<mvc:View   xmlns:mvc="sap.ui.core.mvc" 
+            xmlns="sap.m" 
+            controllerName="ankan.hr.payroll.controller.App" >
+    <!--This will be the Container controll which will acts as a parent 
+    for other views, there are differnet type sof container controll-->
+    <SplitApp id="appCon" />
+</mvc:View>

@@ -1,0 +1,5 @@
+<mvc:View xmlns:mvc="sap.ui.core.mvc" xmlns="sap.m" 
+          controllerName="emc.hr.payroll.controller.View1">
+    <Button text="Go to" icon="sap-icon://arrow-right"
+            press="onNext" />
+</mvc:View>          
